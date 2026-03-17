@@ -44,6 +44,7 @@
   "devDependencies": {
     "@openally/config.eslint": "^2.2.0",
     "@openally/config.typescript": "^1.2.1",
+    "@types/adm-zip": "0.5.7",
     "@types/node": "25.5.0",
     "c8": "^11.0.0",
     "typescript": "^5.9.3",
@@ -51,6 +52,7 @@
   },
   "dependencies": {
     "@nodesecure/fs-walk": "2.0.0",
-    "@openally/github.sdk": "1.1.1"
+    "@openally/github.sdk": "1.1.1",
+    "adm-zip": "0.5.16"
   }
 }
